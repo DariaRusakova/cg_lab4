@@ -2,7 +2,7 @@
 <Project>
   <ProjectOutputs>
     <ProjectOutput>
-      <FullPath>E:\GitHub\d3d12book\Chapter 6 Drawing in Direct3D\Box\x64\Debug\Box.exe</FullPath>
+      <FullPath>E:\GitHub\cg_lab4\Box\x64\Debug\Box.exe</FullPath>
     </ProjectOutput>
   </ProjectOutputs>
   <ContentFiles />
