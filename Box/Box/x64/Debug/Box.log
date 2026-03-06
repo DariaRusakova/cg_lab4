@@ -1,0 +1,7 @@
+﻿  d3dApp.cpp
+  d3dUtil.cpp
+  GameTimer.cpp
+  MathHelper.cpp
+  BoxApp.cpp
+  Создание кода...
+  Box.vcxproj -> E:\GitHub\d3d12book\Chapter 6 Drawing in Direct3D\Box\x64\Debug\Box.exe
