@@ -1,6 +1,2 @@
-﻿  d3dApp.cpp
-  d3dUtil.cpp
-  GameTimer.cpp
-  MathHelper.cpp
-  Создание кода...
-  Box.vcxproj -> E:\GitHub\cg_lab4\Box\x64\Debug\Box.exe
+﻿  BoxApp.cpp
+E:\GitHub\cg_lab4\Box\BoxApp.cpp(5,10): error C1083: Не удается открыть файл включение: d3dx12.h: No such file or directory,

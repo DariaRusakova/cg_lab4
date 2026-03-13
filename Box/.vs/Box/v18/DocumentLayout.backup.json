@@ -5,6 +5,15 @@
     {
       "AbsoluteMoniker": "D:0:0:{B590A678-E935-4AED-AF1F-3B6D02A4AE95}|Box.vcxproj|E:\\GitHub\\cg_lab4\\Box\\BoxApp.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{B590A678-E935-4AED-AF1F-3B6D02A4AE95}|Box.vcxproj|solutionrelative:BoxApp.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B590A678-E935-4AED-AF1F-3B6D02A4AE95}|Box.vcxproj|E:\\GITHUB\\CG_LAB4\\COMMON\\D3DAPP.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B590A678-E935-4AED-AF1F-3B6D02A4AE95}|Box.vcxproj|E:\\GitHub\\cg_lab4\\Common\\d3dApp.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B590A678-E935-4AED-AF1F-3B6D02A4AE95}|Box.vcxproj|E:\\GitHub\\cg_lab4\\Common\\d3dUtil.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,8 +23,47 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "d3dUtil.cpp",
+              "DocumentMoniker": "E:\\GitHub\\cg_lab4\\Common\\d3dUtil.cpp",
+              "RelativeDocumentMoniker": "..\\Common\\d3dUtil.cpp",
+              "ToolTip": "E:\\GitHub\\cg_lab4\\Common\\d3dUtil.cpp",
+              "RelativeToolTip": "..\\Common\\d3dUtil.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-13T18:18:35.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "d3dApp.cpp",
+              "DocumentMoniker": "E:\\GitHub\\cg_lab4\\Common\\d3dApp.cpp",
+              "RelativeDocumentMoniker": "..\\Common\\d3dApp.cpp",
+              "ToolTip": "E:\\GitHub\\cg_lab4\\Common\\d3dApp.cpp",
+              "RelativeToolTip": "..\\Common\\d3dApp.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-07T14:33:01.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "d3dApp.h",
+              "DocumentMoniker": "E:\\GitHub\\cg_lab4\\Common\\d3dApp.h",
+              "RelativeDocumentMoniker": "..\\Common\\d3dApp.h",
+              "ToolTip": "E:\\GitHub\\cg_lab4\\Common\\d3dApp.h",
+              "RelativeToolTip": "..\\Common\\d3dApp.h",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-06T18:37:26.078Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -24,7 +72,7 @@
               "RelativeDocumentMoniker": "BoxApp.cpp",
               "ToolTip": "E:\\GitHub\\cg_lab4\\Box\\BoxApp.cpp",
               "RelativeToolTip": "BoxApp.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-03-06T18:31:49.731Z",
               "EditorCaption": ""
